@@ -1,0 +1,22 @@
+﻿# --- UE5 自動生成・キャッシュ・IDE設定（除外） ---
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.log
+
+# --- バイナリアセット（100MB制限・外部アセット規約対策のため除外） ---
+Content/
+
+UpgradeLog.htm
+.vsconfig
