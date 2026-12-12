@@ -1,0 +1,17 @@
+{
+  "experiment_name": "round_robin_test",
+  "num_matches_per_pair": 10,
+  "seed": 42,
+  "parallel": 4,
+  "ais": [
+    "rule",
+    "mcts"
+  ],
+  "decks": [
+    "fire",
+    "water",
+    "grass"
+  ],
+  "card_usage_high_threshold": 0.80,
+  "card_usage_low_threshold": 0.20
+}
