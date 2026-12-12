@@ -7,7 +7,7 @@ Unreal Engine 5（C++ / Behavior Tree / Blueprint）で制作した、1対1の�
 
 * **実行ビルド（Google ドライブ）**: https://drive.google.com/drive/folders/1C10R5abAN5gnyDGAZuIhwhL6OTq2D6Jb?usp=drive_link
   * ※ 実行ビルドは `FirstGame.exe` 単体ではなく、**フォルダ全体をダウンロード**したうえで `FirstGame.exe` を実行してください。
-* ** プレイ動画 ** : https://youtu.be/sx0TL2tfe3E
+* **プレイ動画** : https://youtu.be/sx0TL2tfe3E
 ## 開発概要
 
 | 項目 | 内容 |
